@@ -1,4 +1,6 @@
-http://www.rsna.org/RadLex.aspx
+http://www.rsna.org/RadLex.aspx        
+http://bioportal.bioontology.org/ontologies/RADLEX         
+
 What is RadLex?
 
 Informatics RadLex logoAs images, imaging reports and medical records move online, radiologists need a unified language to organize and retrieve them. Radiologists currently use a variety of terminologies and standards, but no single lexicon serves all of their needs.
