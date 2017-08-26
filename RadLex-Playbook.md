@@ -1,0 +1,6 @@
+ 	
+RadLex Playbook is a project of the Radiological Society of North America (RSNA), and constitutes a portion of the RadLex ontology. Playbook aims to provide a standard system for naming radiology procedures, based on the elements which define an imaging exam such as modality and body part. By providing standard names and codes for radiologic studies, Playbook is intended to facilitate a variety of operational and quality improvement efforts, including workflow optimization, chargemaster management, radiation dose tracking, enterprise integration and image exchange.
+
+The Playbook project began in 2011, and several institutions contributed exam codes. This led to a large, heterogeneous set of codes. With the release of Playbook version 2, a subset of these codes has been identified as a core set of exams (i.e. Core Playbook) with broad applicability for new adopters. While all historical codes continue to be a part of the Playbook system, these core codes provide a starting point for Playbook deployment.
+
+This website allows interactive search of the Core Playbook, using the drop-down menus below. In addition, Playbook may be downloaded as comma separated value (CSV) spreadsheets. Please refer to the User Guide for more information about the content of these spreadsheets.
